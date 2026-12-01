@@ -224,3 +224,64 @@
 - status: `error`
 - url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2020/1381-resolucao-719
 - error: no extractable text found with capture_method=anatel_html
+## 2026-12-01T17:04:27+00:00
+
+- source_id: `br-res-719-2020`
+- norm: Resolution No. 719/2020, General Licensing Regulation (RGL)
+- status: `updated`
+- url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2020/1381-resolucao-719
+- normalized_sha256: `865cbbed73fc06f2fe25255fb21b31e0ecd139a58d61db1e0a85d6b9e9c63e1f`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-res-719-2020/snapshots/2026-10-01/normalized.txt`
+- diff_summary: 9 added lines, 6 removed lines
+
+```diff
+--- previous
++++ current
+@@ -5,7 +5,7 @@
+ title: Anatel - Resolução nº 719, de 10 de fevereiro de 2020 Agência Nacional de Telecomunicações Anatel - Resolução nº 719, de 10 de fevereiro de 2020
+ Resolução nº 719, de 10 de fevereiro de 2020
+-Publicado: Quarta, 12 Fevereiro 2020 17:05
++Publicado: Quarta-feira, 12 de fevereiro de 2020 17:05
+ |
+-Última atualização: Terça, 22 Setembro 2026 16:04
++Atualização mais recente: Quinta-feira, 12 de novembro de 2026 11:23
+ |
+ Aprova o Regulamento Geral de Licenciamento.
+@@ -78,5 +78,5 @@
+ Art. 22. O art. 11 do Regulamento sobre Condições de Uso de Radiofrequências da Faixa de 5.091 MHz a 5.151 MHz, aprovado pela Resolução nº 545, de 24 de agosto de 2010, passa a vigorar com a seguinte redação:
+ “Art. 11. A Agência somente procederá ao licenciamento de estações quando a autorizada apresentar declaração eletrônica de ciência das regras de coordenação estabelecidas no Regulamento de Uso do Espectro de Radiofrequências, aprovado pela Resolução nº 671, de 3 de novembro de 2016.” (NR) (Revogado pela Resolução n769, de 30 de setembro de 2024)
+-Art. 23. O inciso III do art. 39 do Regulamento sobre Exploração de Serviço Móvel Pessoal – SMP por meio de Rede Virtual (RRV-SMP), aprovado pela Resolução nº 550, de 22 de novembro de 2010, passa a vigorar com a seguinte redação:
++Art. 23. O inciso III do art. 39 do Regulamento sobre Exploração de Serviço Móvel Pessoal – SMP por meio de Rede Virtual (RRV-SMP), aprovado pela Resolução nº 550, de 22 de novembro de 2010, passa a vigorar com a seguinte redação: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ “Art. 39. ....................................................................
+ ..................................................................................
+@@ -133,7 +133,7 @@
+ ..................................................................................
+ § 3º As estações de radioastronomia que demandem proteção, por requerimento da entidade responsável pela estação, deverão ter seus dados cadastrados no Banco de Dados Técnicos e Administrativos da Anatel apenas para efeito de registro, nos termos do Regulamento Geral para o Licenciamento de Estações, aprovado pela Resolução nº 719, de 10 de fevereiro de 2020, devendo ser consideradas em futuras análises de interferências realizadas pela Agência.” (NR)
+-Art. 40. O art. 3º do Regulamento sobre Condições de Uso de Radiofrequências, na Faixa de 450 MHz a 470 MHz, pelo Serviço Limitado Privado no Âmbito dos Aeroportos Nacionais, aprovado pela Resolução nº 628, de 6 de dezembro de 2013, passa a vigorar com a seguinte redação:
++Art. 40. O art. 3º do Regulamento sobre Condições de Uso de Radiofrequências, na Faixa de 450 MHz a 470 MHz, pelo Serviço Limitado Privado no Âmbito dos Aeroportos Nacionais, aprovado pela Resolução nº 628, de 6 de dezembro de 2013, passa a vigorar com a seguinte redação: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ “Art. 3º Para efeitos deste Regulamento, são adotadas as definições constantes na legislação e na regulamentação.” (NR)
+-Art. 41. O art. 5º do Regulamento sobre Condições de Uso de Radiofrequências, na Faixa de 450 MHz a 470 MHz, pelo Serviço Limitado Privado no Âmbito dos Aeroportos Nacionais, aprovado pela Resolução nº 628, de 6 de dezembro de 2013, passa a vigorar com a seguinte redação:
++Art. 41. O art. 5º do Regulamento sobre Condições de Uso de Radiofrequências, na Faixa de 450 MHz a 470 MHz, pelo Serviço Limitado Privado no Âmbito dos Aeroportos Nacionais, aprovado pela Resolução nº 628, de 6 de dezembro de 2013, passa a vigorar com a seguinte redação: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ “Art. 5º. A Anatel somente procederá ao licenciamento das estações quando os interessados em explorar o Serviço Limitado Privado no âmbito de aeroportos nacionais apresentarem documento fornecido pelo órgão competente com parecer favorável ao uso das radiofrequências associadas.”(NR)
+ Art. 42. O item 1.1 da Norma para o Licenciamento de Estações Terrenas, aprovada pela Resolução nº 593, de 7 de junho de 2012, passa a vigorar com a seguinte redação:
+@@ -207,4 +207,5 @@
+ III - das demais estações que estiverem dispensadas do cadastramento conforme regulamentação específica.
+ Art. 6º As estações exclusivamente receptoras podem ser cadastradas no BDTA caso a prestadora ou o proprietário requeira proteção contra interferências prejudiciais.
++Art. 6º As estações exclusivamente receptoras podem ser cadastradas no BDTA pelos interessados, a fim de que sejam consideradas em futuras análises de interferências realizadas pela Agência. (Redação dada pela Resolução Anatel nº 793, de 05 de novembro de 2026)
+ § 1º O pedido de proteção deverá ser acompanhado de justificativa.
+ § 2º Se aceitar a justificativa apresentada, a Anatel deferirá o requerimento de proteção, devendo tal estação ser considerada em futuras análises de interferências realizadas pela Agência.
+@@ -242,4 +243,6 @@
+ Art. 11. É permitido o uso em caráter experimental de estação na forma e condições previstas no regulamento do respectivo serviço de telecomunicações e no Regulamento de Uso do Espectro de Radiofrequências, aprovado pela Resolução nº 671, de 3 de novembro de 2016.
+ Art. 11. É permitido o uso em caráter experimental de estação na forma e condições previstas no Regulamento Geral de Serviços de Telecomunicações e no Regulamento de Uso do Espectro de Radiofrequências. (Redação dada pela Resolução Anatel nº 777, de 28 de abril de 2025)
++Art. 11. É permitido o uso em caráter experimental de estação na forma e condições previstas no Regulamento Geral dos Serviços de Telecomunicações e no Regulamento de Uso do Espectro de Radiofrequências. (Redação dada pela Resolução Anatel nº 793, de 05 de novembro de 2026)
++Parágrafo único. Para o início das emissões experimentais, deve ser feito o cadastramento da estação com antecedência mínima de 5 (cinco) dias úteis. (Redação dada pela Resolução Anatel nº 793, de 05 de novembro de 2026)
+ Seção III
+ Da Solicitação de Licenciamento
+@@ -324,5 +327,5 @@
+ Art. 32. Os boletos para pagamento do licenciamento das estações deverão ser obtidos diretamente, pelas prestadoras, em sistema próprio da Anatel.
+ Art. 33. A exclusão dos dados de estações cadastradas deverá ser realizada pela própria prestadora, por intermédio do BDTA.
+-Art. 34. Constatadas pela Anatel irregularidades em qualquer das etapas do procedimento de licenciamento, a prestadora deverá realizar sua imediata regularização.
++Art. 34. Constatadas pela Anatel irregularidades em qualquer das etapas do procedimento de licenciamento, a prestadora deverá realizar sua imediata regularização. (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ CAPÍTULO IX
+ DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+```

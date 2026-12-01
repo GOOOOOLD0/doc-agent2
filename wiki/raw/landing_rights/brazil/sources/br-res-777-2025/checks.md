@@ -211,3 +211,41 @@
 - status: `error`
 - url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2025/2022-resolucao-777
 - error: no extractable text found with capture_method=anatel_html
+## 2026-12-01T17:04:28+00:00
+
+- source_id: `br-res-777-2025`
+- norm: Resolution No. 777/2025, General Regulation of Telecommunications Services (RGST)
+- status: `updated`
+- url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2025/2022-resolucao-777
+- normalized_sha256: `9bdeab1c35d2066b5b05952983e485e3ec4898b1bf42c1fc315dc5cfb3255ef6`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-res-777-2025/snapshots/2026-10-01/normalized.txt`
+- diff_summary: 4 added lines, 4 removed lines
+
+```diff
+--- previous
++++ current
+@@ -5,7 +5,7 @@
+ title: Anatel - Resolução Anatel nº 777, de 28 de abril de 2025 Agência Nacional de Telecomunicações Anatel - Resolução Anatel nº 777, de 28 de abril de 2025
+ Resolução Anatel nº 777, de 28 de abril de 2025
+-Publicado: Quarta, 30 Abril 2025 14:41
++Publicado: Quarta-feira, 30 de abril de 2025 14:41
+ |
+-Última atualização: Sexta, 30 Janeiro 2026 15:08
++Atualização mais recente: Quinta-feira, 12 de novembro de 2026 16:05
+ |
+ Prazos definidos para os arts. 6º, 7º, 8º, 10º, 21º, 22º e 23º desta Resolução e arts. 17º, 18º e § 1º do art. 60 do Anexo entrarem em vigor foram prorrogados conforme o Acórdão nº 202, de 14 de agosto de 2025.
+@@ -19,5 +19,5 @@
+ RESOLVE:
+ Art. 1º Aprovar o Regulamento Geral dos Serviços de Telecomunicações - RGST, na forma do Anexo a esta Resolução.
+-Art. 2º Revogar, na data da entrada em vigor desta Resolução:
++Art. 2º Revogar, na data da entrada em vigor desta Resolução: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ I - a Resolução nº 36, de 21 de julho de 1998, publicada no Diário Oficial da União em 22 de julho de 1998;
+ II - a Resolução nº 73, de 25 de novembro de 1998, publicada no Diário Oficial da União em 27 de novembro de 1998;
+@@ -172,5 +172,5 @@
+ Art. 24. Destinar as subfaixas de radiofrequências de 1.610 MHz a 1.626,5 MHz adicionalmente ao Serviço Móvel Pessoal (SMP), restrito ao serviço de radiocomunicação móvel por satélite, em caráter primário.
+ Art. 25. Alterar a destinação ao Serviço Móvel Pessoal das subfaixas de radiofrequências de 455 MHz a 456 MHz e de 2.160 MHz a 2.170 MHz para excetuar associação ao serviço de radiocomunicação móvel por satélite.
+-Art. 26. O Plano de Atribuição, Destinação e Distribuição de Faixas de Frequências no Brasil, aprovado pela Resolução nº 772, de 16 de janeiro de 2025, publicada no Diário Oficial da União de 22 de janeiro de 2025, nas faixas de 455 MHz a 456 MHz, de 1.610 MHz a 1.626,5 MHz e de 2.160 MHz a 2.170 MHz, passa a vigorar com as seguintes alterações:
++Art. 26. O Plano de Atribuição, Destinação e Distribuição de Faixas de Frequências no Brasil, aprovado pela Resolução nº 772, de 16 de janeiro de 2025, publicada no Diário Oficial da União de 22 de janeiro de 2025, nas faixas de 455 MHz a 456 MHz, de 1.610 MHz a 1.626,5 MHz e de 2.160 MHz a 2.170 MHz, passa a vigorar com as seguintes alterações: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ I - no Anexo II, que trata das relações entre os serviços de radiocomunicações e de telecomunicações, de radiodifusão e seus ancilares, especificamente no relacionamento associado ao Serviço Móvel Pessoal:
+ móvel pessoal
+```

@@ -1,0 +1,14 @@
+{
+  "source_id": "mn-crc-license-overview",
+  "country": "mongolia",
+  "norm": "CRC new license applicant overview",
+  "url": "https://crc.gov.mn/for-new-license-applicants/tusgai-zovsoorol-4",
+  "fetched_at": "2026-12-01T17:04:30+00:00",
+  "title": "Тусгай зөвшөөрөл email email",
+  "charset": "utf-8",
+  "source_format": "html",
+  "capture_method": "generic_html",
+  "normalized_sha256": "817990f66a9fa6222a97cdc6e0ff7ec6ddea90e3d94f1024a062304aa0e21e40",
+  "status": "updated",
+  "compared_to": "/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-license-overview/snapshots/2026-11-01/normalized.txt"
+}

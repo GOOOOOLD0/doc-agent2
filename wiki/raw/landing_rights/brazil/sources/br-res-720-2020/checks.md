@@ -232,3 +232,58 @@
 - status: `error`
 - url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2020/1382-resolucao-720
 - error: no extractable text found with capture_method=anatel_html
+## 2026-12-01T17:04:28+00:00
+
+- source_id: `br-res-720-2020`
+- norm: Resolution No. 720/2020, General Regulation of Grants (RGO)
+- status: `updated`
+- url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2020/1382-resolucao-720
+- normalized_sha256: `a072257ea67d4c409978a45b0d7fc5368a43797d2f5fd86426b9f1e9b9ea1314`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-res-720-2020/snapshots/2026-10-01/normalized.txt`
+- diff_summary: 10 added lines, 9 removed lines
+
+```diff
+--- previous
++++ current
+@@ -5,7 +5,7 @@
+ title: Anatel - Resolução nº 720, de 10 de fevereiro de 2020 Agência Nacional de Telecomunicações Anatel - Resolução nº 720, de 10 de fevereiro de 2020
+ Resolução nº 720, de 10 de fevereiro de 2020
+-Publicado: Quarta, 12 Fevereiro 2020 14:16
++Publicado: Quarta-feira, 12 de fevereiro de 2020 14:16
+ |
+-Última atualização: Quarta, 20 Maio 2026 12:03
++Atualização mais recente: Terça-feira, 24 de novembro de 2026 09:33
+ |
+ Aprova o Regulamento Geral de Outorgas.
+@@ -63,16 +63,16 @@
+ ..................................................................................
+ Parágrafo único. No caso referido no caput, a descrição técnica do sistema proposto deverá incluir as características da rede de satélite, bem como as faixas de radiofrequências propostas para utilização.” (Revogado pela Resolução n769, de 30 de setembro de 2024)
+-Art. 23. O art. 48 do Regulamento do Serviço Limitado Privado, aprovado pela Resolução nº 617, de 19 de junho de 2013, passa a vigorar com a seguinte redação:
++Art. 23. O art. 48 do Regulamento do Serviço Limitado Privado, aprovado pela Resolução nº 617, de 19 de junho de 2013, passa a vigorar com a seguinte redação: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ “Art. 48. A transferência da autorização para exploração de SLP, bem como as modificações societárias que importem ou não transferência de controle da autorizada, observarão o disposto no Regulamento Geral de Outorgas, aprovado pela Resolução nº 720, de 10 de fevereiro de 2020.” (NR)
+-Art. 24. O art. 51 do Regulamento do Serviço Limitado Privado, aprovado pela Resolução nº 617, de 19 de junho de 2013, passa a vigorar com a seguinte redação:
++Art. 24. O art. 51 do Regulamento do Serviço Limitado Privado, aprovado pela Resolução nº 617, de 19 de junho de 2013, passa a vigorar com a seguinte redação: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ “Art. 51. A autorização para exploração do SLP extingue-se por cassação, caducidade, decaimento, renúncia ou anulação, observando-se o disposto nos arts. 138 a 144 da Lei nº 9.472, de 16 de julho de 1997, e no Regulamento Geral de Outorgas, aprovado pela Resolução nº 720, de 10 de fevereiro de 2020.” (NR)
+-Art. 25. O art. 6º do Regulamento do Serviço Limitado Móvel Aeronáutico e do Serviço Limitado Móvel Marítimo, aprovado pela Resolução nº 651, de 13 de abril de 2015, passa a vigorar com a seguinte redação:
++Art. 25. O art. 6º do Regulamento do Serviço Limitado Móvel Aeronáutico e do Serviço Limitado Móvel Marítimo, aprovado pela Resolução nº 651, de 13 de abril de 2015, passa a vigorar com a seguinte redação: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ “Art. 6º A exploração do SLMA e do SLMM depende de prévia autorização da Anatel, nos termos e condições estabelecidos no Regulamento Geral de Outorgas, aprovado pela Resolução nº 720, de 10 de fevereiro de 2020.” (NR)
+-Art. 26. O caput do art. 7º do Regulamento do Serviço Limitado Móvel Aeronáutico e do Serviço Limitado Móvel Marítimo, aprovado pela Resolução nº 651, de 13 de abril de 2015, passa a vigorar com a seguinte redação:
++Art. 26. O caput do art. 7º do Regulamento do Serviço Limitado Móvel Aeronáutico e do Serviço Limitado Móvel Marítimo, aprovado pela Resolução nº 651, de 13 de abril de 2015, passa a vigorar com a seguinte redação: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ “Art. 7º Sem prejuízo do disposto no Regulamento Geral de Outorgas, aprovado pela Resolução nº 720, de 10 de fevereiro de 2020, a Autorização para a Exploração do SLMA e do SLMM será expedida pela Anatel:
+ .................................................................................” (NR)
+-Art. 27. O art. 38 do Regulamento do Serviço Limitado Móvel Aeronáutico e do Serviço Limitado Móvel Marítimo, aprovado pela Resolução nº 651, de 13 de abril de 2015, passa a vigorar com a seguinte redação:
++Art. 27. O art. 38 do Regulamento do Serviço Limitado Móvel Aeronáutico e do Serviço Limitado Móvel Marítimo, aprovado pela Resolução nº 651, de 13 de abril de 2015, passa a vigorar com a seguinte redação: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ “Art. 38. A transferência da autorização para exploração do serviço, bem como as modificações societárias que importem ou não transferência de controle da autorizada, observará o disposto no Regulamento Geral de Outorgas, aprovado pela Resolução nº 720, de 10 de fevereiro de 2020.” (NR)
+-Art. 28. O art. 41 do Regulamento do Serviço Limitado Móvel Aeronáutico e do Serviço Limitado Móvel Marítimo, aprovado pela Resolução nº 651, de 13 de abril de 2015, passa a vigorar com a seguinte redação:
++Art. 28. O art. 41 do Regulamento do Serviço Limitado Móvel Aeronáutico e do Serviço Limitado Móvel Marítimo, aprovado pela Resolução nº 651, de 13 de abril de 2015, passa a vigorar com a seguinte redação: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ “Art. 41. A autorização para exploração do serviço extingue-se por cassação, caducidade, decaimento, renúncia ou anulação, observando-se o disposto nos arts. 138 a 144 da Lei nº 9.472, de 16 de julho de 1997, e no Regulamento Geral de Outorgas, aprovado pela Resolução nº 720, de 10 de fevereiro de 2020.” (NR)
+ Art. 29. O Regulamento de Uso do Espectro de Radiofrequências, aprovado pela Resolução nº 671, de 3 de novembro de 2016, passa a vigorar acrescido do seguinte artigo 7º-A:
+@@ -167,5 +167,6 @@
+ Art. 12. Independe de autorização a atividade de telecomunicações restrita aos limites de uma mesma edificação, inclusive condomínios de qualquer natureza, ou propriedade móvel ou imóvel, exceto quando envolver o uso de radiofrequências por meio de equipamentos de radiocomunicação que não se enquadrem na definição de radiação restrita.
+ Art. 13. É dispensada a autorização para a exploração de serviços de telecomunicações nos casos nos quais as redes de telecomunicações de suporte utilizem exclusivamente meios confinados e/ou equipamentos de radiocomunicação de radiação restrita, desde que não sejam empregados recursos de numeração em sua prestação.
+-§ 1º No caso dos serviços de telecomunicações de interesse coletivo, a dispensa prevista no caput aplica-se somente àquelas prestadoras com até 5.000 (cinco mil) acessos em serviço.
++Art. 13. É dispensada a autorização para a exploração de serviços de telecomunicações de interesse restrito nos casos em que as redes de telecomunicações de suporte utilizem exclusivamente meios confinados e/ou equipamentos de radiocomunicação de radiação restrita. (Redação dada pela Resolução Anatel nº 792, de 14 de outubro de 2026)
++§ 1º No caso dos serviços de telecomunicações de interesse coletivo, a dispensa prevista no caput aplica-se somente àquelas prestadoras com até 5.000 (cinco mil) acessos em serviço. (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ § 2º A prestadora que fizer uso da dispensa prevista no caput deverá, por meio de sistema eletrônico próprio da Anatel, comunicar previamente o início de suas atividades.
+ § 3º A dispensa prevista no caput não exime a prestadora da obrigatoriedade de atendimento das condições, requisitos e deveres estabelecidos na legislação e na regulamentação.
+```

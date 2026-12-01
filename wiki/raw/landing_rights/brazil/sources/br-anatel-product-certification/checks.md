@@ -156,3 +156,11 @@
  Compartilhe:
  Certifica
 ```
+## 2026-12-01T17:04:20+00:00
+
+- source_id: `br-anatel-product-certification`
+- norm: Certificacao de Produtos
+- status: `no-update`
+- url: https://www.gov.br/anatel/pt-br/regulado/certificacao-de-produtos
+- normalized_sha256: `8b3a5101939ce52211a1436477fce16f63ef81b834b255aba5947ec8b12bb1f7`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-anatel-product-certification/snapshots/2026-11-01/normalized.txt`

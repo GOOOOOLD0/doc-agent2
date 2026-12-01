@@ -49,3 +49,11 @@
  Стандарт
  Нөхцөл шаардлага
 ```
+## 2026-12-01T17:04:35+00:00
+
+- source_id: `mn-crc-radio-frequency-overview`
+- norm: CRC radio frequency overview
+- status: `no-update`
+- url: https://crc.gov.mn/radio-davtamzh/tanilcuulga-3
+- normalized_sha256: `c3c8d3bbc42d92ef7ca2ce3dcfd63000a29b6fb285d51e2830d30e34f3aa921e`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-radio-frequency-overview/snapshots/2026-11-01/normalized.txt`

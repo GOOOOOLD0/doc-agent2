@@ -211,3 +211,27 @@
 - status: `error`
 - url: https://informacoes.anatel.gov.br/legislacao/normas-do-mc/185-portaria-560
 - error: no extractable text found with capture_method=anatel_html
+## 2026-12-01T17:04:29+00:00
+
+- source_id: `br-portaria-560-1997`
+- norm: Portaria No. 560/1997, Norma No. 16/97 for non-geostationary SMGS
+- status: `updated`
+- url: https://informacoes.anatel.gov.br/legislacao/normas-do-mc/185-portaria-560
+- normalized_sha256: `2cde38a3ea9a7aeb5483d1a2a940e16c10c9c36f415f79e48d4bec0cd230fd78`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-portaria-560-1997/snapshots/2026-10-01/normalized.txt`
+- diff_summary: 2 added lines, 2 removed lines
+
+```diff
+--- previous
++++ current
+@@ -5,7 +5,7 @@
+ title: Anatel - Portaria nº 560, de 03 de novembro de 1997 Agência Nacional de Telecomunicações Anatel - Portaria nº 560, de 03 de novembro de 1997
+ Portaria nº 560, de 03 de novembro de 1997
+-Publicado: Terça, 04 Novembro 1997 17:52
++Publicado: Terça-feira, 04 de novembro de 1997 17:52
+ |
+-Última atualização: Quarta, 12 Novembro 2025 13:25
++Atualização mais recente: Quarta-feira, 12 de novembro de 2025 13:25
+ |
+ Aprova a Norma nº 16/1997 - Serviço Móvel Global por Satélite Não-Geoestacionário, na forma do Anexo a esta Portaria.
+```

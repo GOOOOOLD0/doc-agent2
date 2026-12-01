@@ -49,3 +49,11 @@
  Стандарт
  Нөхцөл шаардлага
 ```
+## 2026-12-01T17:04:49+00:00
+
+- source_id: `mn-crc-license-conditions-catalog`
+- norm: CRC license conditions and technical requirements catalog
+- status: `no-update`
+- url: https://crc.gov.mn/terms-of-the-customer-service-contract
+- normalized_sha256: `de3cade20a55acbdc54b7f998d99ab147e77af36ef70e0ce0a5a5e04806ceb76`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-license-conditions-catalog/snapshots/2026-11-01/normalized.txt`

@@ -211,3 +211,27 @@
 - status: `error`
 - url: https://informacoes.anatel.gov.br/legislacao/atos-de-requisitos-tecnicos-de-gestao-do-espectro/2021/1598-ato-9523
 - error: no extractable text found with capture_method=anatel_html
+## 2026-12-01T17:04:14+00:00
+
+- source_id: `br-act-9523-2021`
+- norm: Act No. 9,523/2021, technical and operational requirements for satellite communication systems
+- status: `updated`
+- url: https://informacoes.anatel.gov.br/legislacao/atos-de-requisitos-tecnicos-de-gestao-do-espectro/2021/1598-ato-9523
+- normalized_sha256: `da75091b4a3e1f227da3b00a525133c3489a14a95da625b737fa6c147af9b589`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-act-9523-2021/snapshots/2026-10-01/normalized.txt`
+- diff_summary: 2 added lines, 2 removed lines
+
+```diff
+--- previous
++++ current
+@@ -5,7 +5,7 @@
+ title: Anatel - Ato nº 9523, de 27 de outubro de 2021 Agência Nacional de Telecomunicações Anatel - Ato nº 9523, de 27 de outubro de 2021
+ Ato nº 9523, de 27 de outubro de 2021
+-Publicado: Sexta, 29 Outubro 2021 17:01
++Publicado: Sexta-feira, 29 de outubro de 2021 17:01
+ |
+-Última atualização: Sexta, 19 Dezembro 2025 07:58
++Atualização mais recente: Segunda-feira, 23 de novembro de 2026 17:32
+ |
+ Observação: Este texto não substitui o publicado no DOU de 29/10/2021.
+```

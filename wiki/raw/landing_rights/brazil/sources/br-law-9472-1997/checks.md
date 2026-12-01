@@ -211,3 +211,27 @@
 - status: `error`
 - url: https://informacoes.anatel.gov.br/legislacao/leis/2-lei-9472
 - error: no extractable text found with capture_method=anatel_html
+## 2026-12-01T17:04:12+00:00
+
+- source_id: `br-law-9472-1997`
+- norm: Law No. 9,472/1997, General Telecommunications Law (LGT)
+- status: `updated`
+- url: https://informacoes.anatel.gov.br/legislacao/leis/2-lei-9472
+- normalized_sha256: `2eb5cb595804570437347b0c4218405c0bced6cdfd60d44c84ad30a8bf5ac696`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-law-9472-1997/snapshots/2026-10-01/normalized.txt`
+- diff_summary: 2 added lines, 2 removed lines
+
+```diff
+--- previous
++++ current
+@@ -5,7 +5,7 @@
+ title: Anatel - Lei nº 9.472, de 16 de julho de 1997 Agência Nacional de Telecomunicações Anatel - Lei nº 9.472, de 16 de julho de 1997
+ Lei nº 9.472, de 16 de julho de 1997
+-Publicado: Quinta, 17 Julho 1997 17:57
++Publicado: Quinta-feira, 17 de julho de 1997 17:57
+ |
+-Última atualização: Segunda, 24 Março 2025 17:39
++Atualização mais recente: Segunda-feira, 24 de março de 2025 17:39
+ |
+ SUMÁRIO
+```

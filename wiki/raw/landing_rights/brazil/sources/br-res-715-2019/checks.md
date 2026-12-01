@@ -211,3 +211,36 @@
 - status: `error`
 - url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2019/1350-resolucao-715
 - error: no extractable text found with capture_method=anatel_html
+## 2026-12-01T17:04:25+00:00
+
+- source_id: `br-res-715-2019`
+- norm: Resolution No. 715/2019, conformity assessment and homologation of telecom products
+- status: `updated`
+- url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2019/1350-resolucao-715
+- normalized_sha256: `304f915a24a4e9097c211a42023e7c94af4ee9a76ae9fbdde70943b5ec8cbceb`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-res-715-2019/snapshots/2026-10-01/normalized.txt`
+- diff_summary: 4 added lines, 4 removed lines
+
+```diff
+--- previous
++++ current
+@@ -5,7 +5,7 @@
+ title: Anatel - Resolução nº 715, de 23 de outubro de 2019 Agência Nacional de Telecomunicações Anatel - Resolução nº 715, de 23 de outubro de 2019
+ Resolução nº 715, de 23 de outubro de 2019
+-Publicado: Quinta, 24 Outubro 2019 17:12
++Publicado: Quinta-feira, 24 de outubro de 2019 17:12
+ |
+-Última atualização: Sexta, 06 Março 2026 16:04
++Atualização mais recente: Quinta-feira, 12 de novembro de 2026 10:36
+ |
+ Aprova o Regulamento de Avaliação da Conformidade e de Homologação de Produtos para Telecomunicações.
+@@ -21,6 +21,6 @@
+ Art. 1º Aprovar o Regulamento de Avaliação da Conformidade e de Homologação de Produtos para Telecomunicações, na forma do Anexo a esta Resolução.
+ Parágrafo único. O Regulamento a que se refere o caput entrará em vigor no prazo de 180 (cento e oitenta) dias a contar da data da publicação desta Resolução, exceto em relação às obrigações contidas no Título IV e art. 58, referentes, respectivamente, ao programa de supervisão de mercado e à isenção dos emolumentos de homologação, que entrarão em vigor na data da publicação desta Resolução.
+-Art. 2º Revogar o Anexo II e os arts. 29, inciso II, e 52, caput, do Regulamento para Certificação e Homologação de Produtos para Telecomunicações, aprovado pela Resolução nº 242, de 30 de novembro de 2000.
+-Art. 3º Revogar, no prazo de 180 (cento e oitenta dias) a contar da data da publicação desta Resolução:
++Art. 2º Revogar o Anexo II e os arts. 29, inciso II, e 52, caput, do Regulamento para Certificação e Homologação de Produtos para Telecomunicações, aprovado pela Resolução nº 242, de 30 de novembro de 2000. (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
++Art. 3º Revogar, no prazo de 180 (cento e oitenta dias) a contar da data da publicação desta Resolução: (Revogado pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ I - a Resolução nº 242, de 30 de novembro de 2000, que aprova o Regulamento para Certificação e Homologação de Produtos para Telecomunicações; e,
+ II - a Resolução nº 323, de 7 de novembro de 2002, que aprova a Norma para Certificação de Produtos para Telecomunicações.
+```

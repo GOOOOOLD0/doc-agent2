@@ -49,3 +49,11 @@
  Стандарт
  Нөхцөл шаардлага
 ```
+## 2026-12-01T17:04:51+00:00
+
+- source_id: `mn-crc-regulatory-service-fees`
+- norm: CRC regulatory service fees page
+- status: `no-update`
+- url: https://crc.gov.mn/zoxicuulaltyn-uilcilgeenii-xols-2
+- normalized_sha256: `9814a7f444030883f2f83090627dec1f4f11fdbab3ff5cb5ae4111682a457f08`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-regulatory-service-fees/snapshots/2026-11-01/normalized.txt`

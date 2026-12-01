@@ -158,3 +158,24 @@
 - url: https://www.gov.br/anatel/pt-br/regulado/certificacao-de-produtos/ocds
 - normalized_sha256: `65e03402b223b2079e8b7e8392f763bf3e2016579b8a2c310c87296ae2bc0fd0`
 - compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-anatel-ocd-list/snapshots/2026-10-01/normalized.txt`
+## 2026-12-01T17:04:22+00:00
+
+- source_id: `br-anatel-ocd-list`
+- norm: Organismos de Certificacao Designados
+- status: `updated`
+- url: https://www.gov.br/anatel/pt-br/regulado/certificacao-de-produtos/ocds
+- normalized_sha256: `30ed3ab80e7f002ab79334d732fada79624cdb4c6ffbac256ee32a58effff7b5`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-anatel-ocd-list/snapshots/2026-11-01/normalized.txt`
+- diff_summary: 1 added lines, 1 removed lines
+
+```diff
+--- previous
++++ current
+@@ -6,5 +6,5 @@
+ Organismos de Certificação Designados (OCD)
+ Organismo de Certificação Designado (OCD) é a instituição técnica legalmente constituída que, por delegação da Anatel, conduz processos de avaliação da conformidade de produtos para telecomunicações, no âmbito da certificação compulsória, e expede os certificados de conformidade correspondentes. Os certificados de conformidade de produtos para telecomunicações expedidos pelos OCD’s constituem pré-requisito necessário à expedição da homologação, pela Anatel, para fins de comercialização e utilização legais destes produtos no Brasil.
+-Publicado em 01/01/2016 16:58Modificado em 30/09/2026 08:48
++Publicado em 01/01/2016 16:58Modificado em 01/12/2026 08:04
+ Compartilhe:
+ ABCP CERTIFICADORA DE PRODUTOS LTDA
+```
