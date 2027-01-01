@@ -80,3 +80,11 @@
 - url: https://crc.gov.mn/for-new-license-applicants/batalgaazuulalt-e/toxirlyn-gercilgee-batalgaazuulalt
 - normalized_sha256: `62594021639733c150d43fe54e0e1d1e4d1b95d085fc4fd368506ef4ebd0d3b2`
 - compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-equipment-conformity/snapshots/2026-11-01/normalized.txt`
+## 2027-01-01T07:54:46+00:00
+
+- source_id: `mn-crc-equipment-conformity`
+- norm: CRC conformity certificate application page
+- status: `no-update`
+- url: https://crc.gov.mn/for-new-license-applicants/batalgaazuulalt-e/toxirlyn-gercilgee-batalgaazuulalt
+- normalized_sha256: `62594021639733c150d43fe54e0e1d1e4d1b95d085fc4fd368506ef4ebd0d3b2`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-equipment-conformity/snapshots/2026-12-01/normalized.txt`

@@ -235,3 +235,11 @@
  |
  Mensagem de veto
 ```
+## 2027-01-01T07:54:35+00:00
+
+- source_id: `br-law-5070-1966`
+- norm: Law No. 5,070/1966, FISTEL Law
+- status: `no-update`
+- url: https://informacoes.anatel.gov.br/legislacao/leis/474-lei-5070
+- normalized_sha256: `5632e386a2c100966ef08eff3fead78b508c6772c229c0ecc12a49532e0b7284`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-law-5070-1966/snapshots/2026-12-01/normalized.txt`

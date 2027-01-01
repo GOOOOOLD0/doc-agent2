@@ -249,3 +249,58 @@
  I - no Anexo II, que trata das relações entre os serviços de radiocomunicações e de telecomunicações, de radiodifusão e seus ancilares, especificamente no relacionamento associado ao Serviço Móvel Pessoal:
  móvel pessoal
 ```
+## 2027-01-01T07:54:38+00:00
+
+- source_id: `br-res-777-2025`
+- norm: Resolution No. 777/2025, General Regulation of Telecommunications Services (RGST)
+- status: `updated`
+- url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2025/2022-resolucao-777
+- normalized_sha256: `cc43300cdcdde79ac26b8ddf26cb27fe5b7b8e689a4f06e9510cd1fa16836f70`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-res-777-2025/snapshots/2026-12-01/normalized.txt`
+- diff_summary: 20 added lines, 1 removed lines
+
+```diff
+--- previous
++++ current
+@@ -7,5 +7,5 @@
+ Publicado: Quarta-feira, 30 de abril de 2025 14:41
+ |
+-Atualização mais recente: Quinta-feira, 12 de novembro de 2026 16:05
++Atualização mais recente: Segunda-feira, 14 de dezembro de 2026 10:16
+ |
+ Prazos definidos para os arts. 6º, 7º, 8º, 10º, 21º, 22º e 23º desta Resolução e arts. 17º, 18º e § 1º do art. 60 do Anexo entrarem em vigor foram prorrogados conforme o Acórdão nº 202, de 14 de agosto de 2025.
+@@ -1047,4 +1047,21 @@
+ Art. 179. As prestadoras de SMP que pactuarem acordos de atendimento a Usuários Visitantes de outras Áreas de Prestação são obrigadas a estender as condições das avenças de forma equivalente às demais prestadoras interessadas, respeitado o padrão de tecnologia utilizado pela prestadora que atender o Usuário Visitante.
+ Parágrafo único. A obrigatoriedade não se aplica à área geográfica comum às Áreas de Prestação de serviço entre as prestadoras envolvidas.
++Art. 179-A É obrigatório o atendimento a Usuários Visitantes de todas as prestadoras de SMP nas redes do SMP instaladas para cumprimento de compromissos de cobertura e expansão fixados pela Anatel ou com financiamento, total ou parcial, do setor público federal. (Incluído pela Resolução Anatel nº 794, de 06 de novembro de 2026)
++§ 1º A obrigação estabelecida no caput aplica-se exclusivamente:
++I - aos municípios com menos de 30 (trinta) mil habitantes; ou,
++II - às localidades que não sejam sede municipal.
++§ 2º Os municípios atendidos por força do § 1º que venham a superar o limiar de 30 (trinta) mil habitantes devem permanecer com atendimento obrigatório a Usuários Visitantes.
++Art. 179-B. É obrigatório o atendimento a Usuários Visitantes de todas as prestadoras do SMP em rodovias federais e em rodovias estaduais. (Incluído pela Resolução Anatel nº 794, de 06 de novembro de 2026)
++Parágrafo único. A obrigação prevista no caput não se aplica às áreas urbanas da sede dos municípios com mais de 30 (trinta) mil habitantes.
++Art. 179-C. É obrigatória a celebração de acordo que viabilize o atendimento previsto nos arts. 179-A e 179-B onde a prestadora do Usuário Visitante possuir autorização, mas não ofertar o serviço por meios próprios, nem por intermédio de terceiros. (Incluído pela Resolução Anatel nº 794, de 06 de novembro de 2026)
++§ 1º O atendimento a Usuários Visitantes previsto nos arts. 179-A e 179-B também deverá:
++I - incluir em seu escopo todas as tecnologias e radiofrequências disponíveis naquela área; e,
++II - ocorrer de maneira automática, para todos os Usuários, inclusive na mesma Área de Registro do Usuário Visitante.
++§ 2º Para o atendimento previsto nos arts. 179-A e 179-B, a cobrança do Usuário Visitante observará as condições da Oferta de SMP por ele contratada como se o atendimento ocorresse na rede de sua própria prestadora.
++§ 3º As hipóteses de dispensa por inviabilidade técnica do cumprimento das obrigações previstas nos arts. 179-A e 179-B serão analisadas pela Superintendência da Anatel responsável pela universalização e ampliação do acesso.
++§ 4º A dispensa de que trata o § 3º terá caráter estritamente transitório e vigência por prazo determinado, sujeitando-se a reavaliações periódicas face à evolução tecnológica das redes e da infraestrutura local.
++§ 5º Não constituem hipóteses de dispensa do cumprimento das obrigações previstas nos arts. 179-A e 179-B, motivações de ordem puramente econômica, financeira, conveniência operacional ou dificuldades de negociação contratual entre as prestadoras envolvidas.
++§ 6º As disposições previstas no art. 66, § 6º, do Plano Geral de Metas de Competição - PGMC, aprovado pela Resolução nº 783, de 3 de setembro de 2025, não se aplicam aos casos previstos nos arts. 179-A e 179-B.
++§ 7º O disposto nos arts. 179-Ae 179-B aplica-se às Credenciadas de Rede Virtual por meio dos acordos firmados pela sua Prestadora Origem.
+ Seção V
+ Das Características Operacionais do SMP
+@@ -1067,4 +1084,5 @@
+ § 1º Excetuam-se como obrigatoriedade do disposto no caput as regras de marcação de chamadas entre localidades de uma mesma Área com Continuidade.
+ § 2º A aplicação das regras e condições previstas no caput não afasta a aplicação do disposto nos artigos 178 e 179 deste Regulamento, relativos ao atendimento de Usuário Visitante.
++§ 2º A aplicação das regras e condições previstas no caput não afasta a aplicação do disposto nos arts. 178, 179, 179-A e 179-B deste Regulamento, relativos ao atendimento de Usuário Visitante. (Redação dada pela Resolução Anatel nº 794, de 06 de novembro de 2026)
+ Seção VI
+ Da Seleção de Prestadora
+@@ -1329,4 +1347,5 @@
+ Art. 251. Não haverá limite ao número de Autorizações de Rede Virtual, salvo em caso de impossibilidade técnica ou, excepcionalmente, quando o excesso de competidores puder comprometer a prestação do serviço.
+ Parágrafo único. As Autorizações de Rede Virtual no SMP serão expedidas por prazo indeterminado e a título oneroso, mediante pagamento de valor estipulado de acordo com o Regulamento de Cobrança de Preço Público pelo Direito de Exploração de Serviços de Telecomunicações e pelo Direito de Exploração de Satélite.
++Parágrafo único. As Autorizações de Rede Virtual no SMP serão expedidas por prazo indeterminado e a título oneroso, mediante pagamento de valor estipulado de acordo com o Regulamento Geral de Outorgas. (Redação dada pela Resolução Anatel nº 792, de 14 de outubro de 2026)
+ Art. 252. A transferência da autorização para exploração de SMP por meio de Rede Virtual, bem como as modificações societárias que importem ou não transferência de controle da autorizada, observarão o disposto no Regulamento Geral de Outorgas, aprovado pela Resolução nº 720, de 10 de fevereiro de 2020.
+ Subseção IV
+```

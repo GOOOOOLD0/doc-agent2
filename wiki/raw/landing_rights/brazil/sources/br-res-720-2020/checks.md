@@ -287,3 +287,11 @@
  § 2º A prestadora que fizer uso da dispensa prevista no caput deverá, por meio de sistema eletrônico próprio da Anatel, comunicar previamente o início de suas atividades.
  § 3º A dispensa prevista no caput não exime a prestadora da obrigatoriedade de atendimento das condições, requisitos e deveres estabelecidos na legislação e na regulamentação.
 ```
+## 2027-01-01T07:54:37+00:00
+
+- source_id: `br-res-720-2020`
+- norm: Resolution No. 720/2020, General Regulation of Grants (RGO)
+- status: `no-update`
+- url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2020/1382-resolucao-720
+- normalized_sha256: `a072257ea67d4c409978a45b0d7fc5368a43797d2f5fd86426b9f1e9b9ea1314`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-res-720-2020/snapshots/2026-12-01/normalized.txt`

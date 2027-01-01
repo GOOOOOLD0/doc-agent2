@@ -1,0 +1,14 @@
+{
+  "source_id": "mn-legal-satellite-frequency-rules",
+  "country": "mongolia",
+  "norm": "CRC Resolution No. 37/2022 approving satellite communication system frequency allocation and technical requirements",
+  "url": "https://legalinfo.mn/mn/detail?lawId=16531361633621",
+  "fetched_at": "2027-01-01T07:54:49+00:00",
+  "title": "\"САНСРЫН ХОЛБООНЫ СИСТЕМД АШИГЛАХ РАДИО ДАВТАМЖИЙН ЗУРВАСЫН ХУВААРИЛАЛТ, ТЕХНИКИЙН НӨХЦӨЛ, ШААРДЛАГА\" ШИНЭЧЛЭН БАТЛАХ ТУХАЙ /ЗХХАЭ №28 2022.10.03/",
+  "charset": "utf-8",
+  "source_format": "html",
+  "capture_method": "generic_html",
+  "normalized_sha256": "ce6546d7151dacd709fedd3804b0074b2544ae671512587d14e018a862cd8fed",
+  "status": "updated",
+  "compared_to": "/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-legal-satellite-frequency-rules/snapshots/2026-10-01/normalized.txt"
+}

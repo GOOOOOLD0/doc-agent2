@@ -1,0 +1,14 @@
+{
+  "source_id": "mn-legal-investment-law",
+  "country": "mongolia",
+  "norm": "Investment Law of Mongolia",
+  "url": "https://legalinfo.mn/mn/detail?lawId=9491",
+  "fetched_at": "2027-01-01T07:55:09+00:00",
+  "title": "ХӨРӨНГӨ ОРУУЛАЛТЫН ТУХАЙ",
+  "charset": "utf-8",
+  "source_format": "html",
+  "capture_method": "generic_html",
+  "normalized_sha256": "efd501211fd654854e8e2dc5faacd4422fc79d8fa44e6318436b707c5c5d9e50",
+  "status": "updated",
+  "compared_to": "/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-legal-investment-law/snapshots/2026-10-01/normalized.txt"
+}

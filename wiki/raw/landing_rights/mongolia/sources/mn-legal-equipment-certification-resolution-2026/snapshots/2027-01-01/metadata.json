@@ -1,0 +1,14 @@
+{
+  "source_id": "mn-legal-equipment-certification-resolution-2026",
+  "country": "mongolia",
+  "norm": "CRC Resolution No. 24/2026 approving the information and communications equipment certification procedure",
+  "url": "https://legalinfo.mn/mn/detail?lawId=17435913766732",
+  "fetched_at": "2027-01-01T07:55:21+00:00",
+  "title": "ЖУРАМ ШИНЭЧЛЭН БАТЛАХ ТУХАЙ /Мэдээлэл, харилцаа холбооны тоног төхөөрөмжийг баталгаажуулах журам/",
+  "charset": "utf-8",
+  "source_format": "html",
+  "capture_method": "generic_html",
+  "normalized_sha256": "de4c9df382e95e080481ed545da40b9b77d55505c7fde33e0394172d3f71da45",
+  "status": "updated",
+  "compared_to": "/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-legal-equipment-certification-resolution-2026/snapshots/2026-10-01/normalized.txt"
+}

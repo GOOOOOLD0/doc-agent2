@@ -235,3 +235,11 @@
  |
  Observação: Este texto não substitui o publicado no DOU de 25/10/2021.
 ```
+## 2027-01-01T07:54:22+00:00
+
+- source_id: `br-act-9426-2021`
+- norm: Act No. 9,426/2021, coexistence parameters between terrestrial and satellite stations
+- status: `no-update`
+- url: https://informacoes.anatel.gov.br/legislacao/atos-de-requisitos-tecnicos-de-gestao-do-espectro/2021/1597-ato-9426
+- normalized_sha256: `d0266cb4ec12eb80b9accfbfe5e8ea29fcef08162fe12db1f2600ff31f11d8b6`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-act-9426-2021/snapshots/2026-12-01/normalized.txt`

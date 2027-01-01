@@ -48,3 +48,41 @@ More details here: https://curl.se/docs/sslcerts.html
 curl failed to verify the legitimacy of the server and therefore could not
 establish a secure connection to it. To learn more about this situation and
 how to fix it, please visit the webpage mentioned above.
+## 2027-01-01T07:54:49+00:00
+
+- source_id: `mn-legal-satellite-frequency-rules`
+- norm: CRC Resolution No. 37/2022 approving satellite communication system frequency allocation and technical requirements
+- status: `updated`
+- url: https://legalinfo.mn/mn/detail?lawId=16531361633621
+- normalized_sha256: `ce6546d7151dacd709fedd3804b0074b2544ae671512587d14e018a862cd8fed`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-legal-satellite-frequency-rules/snapshots/2026-10-01/normalized.txt`
+- diff_summary: 2 added lines, 4 removed lines
+
+```diff
+--- previous
++++ current
+@@ -10,5 +10,4 @@
+ A
+ A
+-Бүртгүүлэх
+ Нэвтрэх
+ en
+@@ -28,10 +27,8 @@
+ Төсөлд санал өгөх
+ Хуулийн төсөлд санал өгөх
+-ЗХХА-ын төсөлд санал өгөх
++Тогтоолын төсөлд санал өгөх
+ Хэлэлцүүлэг
+ Сонирхлын бүлэг
+ Хайлт
+-Бүртгүүлэх
+-Бүртгүүлэх
+ Нүүр
+ Харилцаа холбооны зохицуулах хороо
+@@ -47,4 +44,5 @@
+ Эрх зүйн акт
+ Хавсралт
++Нэмэлт өөрчлөлт
+ Сонсох / Сонгосон утга сонсох
+ Pdf
+```

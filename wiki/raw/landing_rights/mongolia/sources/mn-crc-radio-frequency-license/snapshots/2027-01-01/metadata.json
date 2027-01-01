@@ -1,0 +1,14 @@
+{
+  "source_id": "mn-crc-radio-frequency-license",
+  "country": "mongolia",
+  "norm": "Radio frequency and frequency band use special license page",
+  "url": "https://crc.gov.mn/for-new-license-applicants/tusgai-zovsoorol-4/radio-davtamz-asiglax-tusgai-zovsoorol",
+  "fetched_at": "2027-01-01T07:54:43+00:00",
+  "title": "Радио давтамж ашиглах тусгай зөвшөөрөл email email",
+  "charset": "utf-8",
+  "source_format": "html",
+  "capture_method": "generic_html",
+  "normalized_sha256": "847d0efcf9d8f9b376f86ae680629a5452702d5203097d727bf5223b057a0aeb",
+  "status": "updated",
+  "compared_to": "/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-radio-frequency-license/snapshots/2026-12-01/normalized.txt"
+}

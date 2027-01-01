@@ -81,3 +81,11 @@
 - url: https://crc.gov.mn/documents/mongol-ulsyn-xuuliud
 - normalized_sha256: `cef682e5582bdbe28c39cadf9fed3779f2d9af4ba5f596d769054f92280d2233`
 - compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-laws-catalog/snapshots/2026-11-01/normalized.txt`
+## 2027-01-01T07:54:48+00:00
+
+- source_id: `mn-crc-laws-catalog`
+- norm: CRC catalog of Mongolian laws
+- status: `no-update`
+- url: https://crc.gov.mn/documents/mongol-ulsyn-xuuliud
+- normalized_sha256: `cef682e5582bdbe28c39cadf9fed3779f2d9af4ba5f596d769054f92280d2233`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-laws-catalog/snapshots/2026-12-01/normalized.txt`

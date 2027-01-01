@@ -235,3 +235,11 @@
  |
  SUMÁRIO
 ```
+## 2027-01-01T07:54:20+00:00
+
+- source_id: `br-law-9472-1997`
+- norm: Law No. 9,472/1997, General Telecommunications Law (LGT)
+- status: `no-update`
+- url: https://informacoes.anatel.gov.br/legislacao/leis/2-lei-9472
+- normalized_sha256: `2eb5cb595804570437347b0c4218405c0bced6cdfd60d44c84ad30a8bf5ac696`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-law-9472-1997/snapshots/2026-12-01/normalized.txt`

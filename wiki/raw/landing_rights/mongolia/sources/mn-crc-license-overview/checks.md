@@ -123,3 +123,11 @@
  9.9. Радио, телевизийн газрын сүлжээний үйлчилгээ эрхлэх
  9.10. Сансрын холбооны сүлжээ байгуулах, түүний ашиглалт, үйлчилгээ эрхлэх
 ```
+## 2027-01-01T07:54:39+00:00
+
+- source_id: `mn-crc-license-overview`
+- norm: CRC new license applicant overview
+- status: `no-update`
+- url: https://crc.gov.mn/for-new-license-applicants/tusgai-zovsoorol-4
+- normalized_sha256: `817990f66a9fa6222a97cdc6e0ff7ec6ddea90e3d94f1024a062304aa0e21e40`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-license-overview/snapshots/2026-12-01/normalized.txt`

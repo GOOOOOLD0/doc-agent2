@@ -48,3 +48,35 @@ More details here: https://curl.se/docs/sslcerts.html
 curl failed to verify the legitimacy of the server and therefore could not
 establish a secure connection to it. To learn more about this situation and
 how to fix it, please visit the webpage mentioned above.
+## 2027-01-01T07:55:14+00:00
+
+- source_id: `mn-legal-radio-frequency-fee-rule`
+- norm: Procedure for setting radio-frequency usage and regulatory service fees
+- status: `updated`
+- url: https://legalinfo.mn/mn/detail?lawId=16530825397721
+- normalized_sha256: `60aacdcf6c1b22adf61c66cf3bd76f8bd6da824c19cfc661e6bd6534f91e5eb8`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-legal-radio-frequency-fee-rule/snapshots/2026-10-01/normalized.txt`
+- diff_summary: 1 added lines, 4 removed lines
+
+```diff
+--- previous
++++ current
+@@ -10,5 +10,4 @@
+ A
+ A
+-Бүртгүүлэх
+ Нэвтрэх
+ en
+@@ -28,10 +27,8 @@
+ Төсөлд санал өгөх
+ Хуулийн төсөлд санал өгөх
+-ЗХХА-ын төсөлд санал өгөх
++Тогтоолын төсөлд санал өгөх
+ Хэлэлцүүлэг
+ Сонирхлын бүлэг
+ Хайлт
+-Бүртгүүлэх
+-Бүртгүүлэх
+ Нүүр
+ Сайдын тушаал
+```

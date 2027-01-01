@@ -285,3 +285,11 @@
  CAPÍTULO IX
  DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 ```
+## 2027-01-01T07:54:36+00:00
+
+- source_id: `br-res-719-2020`
+- norm: Resolution No. 719/2020, General Licensing Regulation (RGL)
+- status: `no-update`
+- url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2020/1381-resolucao-719
+- normalized_sha256: `865cbbed73fc06f2fe25255fb21b31e0ecd139a58d61db1e0a85d6b9e9c63e1f`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-res-719-2020/snapshots/2026-12-01/normalized.txt`

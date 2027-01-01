@@ -301,3 +301,11 @@
  Art. 26. Antes de conferir o Direito de Exploração de Satélite Estrangeiro, a Agência poderá considerar aspectos relativos à reciprocidade de tratamento do país de origem do satélite estrangeiro com respeito a satélites brasileiros.
  Art. 27. Após a entrada em operação, o Provimento da Capacidade Satelital não pode ser interrompido por mais de 30 (trinta) dias consecutivos, durante todo o período de validade do Direito de Exploração.
 ```
+## 2027-01-01T07:54:21+00:00
+
+- source_id: `br-res-748-2021`
+- norm: Resolution No. 748/2021, General Regulation for the Exploitation of Satellites
+- status: `no-update`
+- url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2021/1595-resolucao-748
+- normalized_sha256: `29283b5c7206855bec20452830889b33f2dbe802a829d6ae49674abe1a36684f`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-res-748-2021/snapshots/2026-12-01/normalized.txt`

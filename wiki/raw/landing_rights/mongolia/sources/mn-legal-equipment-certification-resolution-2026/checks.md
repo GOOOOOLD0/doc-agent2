@@ -48,3 +48,35 @@ More details here: https://curl.se/docs/sslcerts.html
 curl failed to verify the legitimacy of the server and therefore could not
 establish a secure connection to it. To learn more about this situation and
 how to fix it, please visit the webpage mentioned above.
+## 2027-01-01T07:55:21+00:00
+
+- source_id: `mn-legal-equipment-certification-resolution-2026`
+- norm: CRC Resolution No. 24/2026 approving the information and communications equipment certification procedure
+- status: `updated`
+- url: https://legalinfo.mn/mn/detail?lawId=17435913766732
+- normalized_sha256: `de4c9df382e95e080481ed545da40b9b77d55505c7fde33e0394172d3f71da45`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-legal-equipment-certification-resolution-2026/snapshots/2026-10-01/normalized.txt`
+- diff_summary: 1 added lines, 4 removed lines
+
+```diff
+--- previous
++++ current
+@@ -10,5 +10,4 @@
+ A
+ A
+-Бүртгүүлэх
+ Нэвтрэх
+ en
+@@ -28,10 +27,8 @@
+ Төсөлд санал өгөх
+ Хуулийн төсөлд санал өгөх
+-ЗХХА-ын төсөлд санал өгөх
++Тогтоолын төсөлд санал өгөх
+ Хэлэлцүүлэг
+ Сонирхлын бүлэг
+ Хайлт
+-Бүртгүүлэх
+-Бүртгүүлэх
+ Нүүр
+ Харилцаа холбооны зохицуулах хороо
+```

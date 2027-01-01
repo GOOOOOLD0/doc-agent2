@@ -1,0 +1,14 @@
+{
+  "source_id": "mn-legal-permits-law",
+  "country": "mongolia",
+  "norm": "Law on Permits of Mongolia",
+  "url": "https://legalinfo.mn/mn/detail?lawId=16530780109311",
+  "fetched_at": "2027-01-01T07:55:02+00:00",
+  "title": "ЗӨВШӨӨРӨЛ, МЭДЭГДЛИЙН ТУХАЙ",
+  "charset": "utf-8",
+  "source_format": "html",
+  "capture_method": "generic_html",
+  "normalized_sha256": "d61f1fd51e938384ae758d69d403b60a93d39818e4da2462b5f1b3a7df649396",
+  "status": "updated",
+  "compared_to": "/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-legal-permits-law/snapshots/2026-09-01/normalized.txt"
+}

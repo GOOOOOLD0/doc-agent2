@@ -244,3 +244,11 @@
  I - a Resolução nº 242, de 30 de novembro de 2000, que aprova o Regulamento para Certificação e Homologação de Produtos para Telecomunicações; e,
  II - a Resolução nº 323, de 7 de novembro de 2002, que aprova a Norma para Certificação de Produtos para Telecomunicações.
 ```
+## 2027-01-01T07:54:36+00:00
+
+- source_id: `br-res-715-2019`
+- norm: Resolution No. 715/2019, conformity assessment and homologation of telecom products
+- status: `no-update`
+- url: https://informacoes.anatel.gov.br/legislacao/resolucoes/2019/1350-resolucao-715
+- normalized_sha256: `304f915a24a4e9097c211a42023e7c94af4ee9a76ae9fbdde70943b5ec8cbceb`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-res-715-2019/snapshots/2026-12-01/normalized.txt`

@@ -235,3 +235,11 @@
  |
  Aprova a Norma nº 16/1997 - Serviço Móvel Global por Satélite Não-Geoestacionário, na forma do Anexo a esta Portaria.
 ```
+## 2027-01-01T07:54:38+00:00
+
+- source_id: `br-portaria-560-1997`
+- norm: Portaria No. 560/1997, Norma No. 16/97 for non-geostationary SMGS
+- status: `no-update`
+- url: https://informacoes.anatel.gov.br/legislacao/normas-do-mc/185-portaria-560
+- normalized_sha256: `2cde38a3ea9a7aeb5483d1a2a940e16c10c9c36f415f79e48d4bec0cd230fd78`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-portaria-560-1997/snapshots/2026-12-01/normalized.txt`

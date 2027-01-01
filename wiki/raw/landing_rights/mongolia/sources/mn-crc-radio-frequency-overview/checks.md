@@ -57,3 +57,23 @@
 - url: https://crc.gov.mn/radio-davtamzh/tanilcuulga-3
 - normalized_sha256: `c3c8d3bbc42d92ef7ca2ce3dcfd63000a29b6fb285d51e2830d30e34f3aa921e`
 - compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-radio-frequency-overview/snapshots/2026-11-01/normalized.txt`
+## 2027-01-01T07:54:44+00:00
+
+- source_id: `mn-crc-radio-frequency-overview`
+- norm: CRC radio frequency overview
+- status: `updated`
+- url: https://crc.gov.mn/radio-davtamzh/tanilcuulga-3
+- normalized_sha256: `418b9e3d700416857e52f9e89ccd85a64ae06733b4937602d28757dfdac52c99`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-radio-frequency-overview/snapshots/2026-12-01/normalized.txt`
+- diff_summary: 1 added lines, 0 removed lines
+
+```diff
+--- previous
++++ current
+@@ -19,4 +19,5 @@
+ Хяналт, хэмжилт, шалгалт
+ Хяналтын төвийн түүх, тоног төхөөрөмж
++Судалгаа
+ Facebook
+ Танилцуулга
+```

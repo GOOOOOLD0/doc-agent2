@@ -67,3 +67,35 @@ More details here: https://curl.se/docs/sslcerts.html
 curl failed to verify the legitimacy of the server and therefore could not
 establish a secure connection to it. To learn more about this situation and
 how to fix it, please visit the webpage mentioned above.
+## 2027-01-01T07:55:26+00:00
+
+- source_id: `mn-legal-standardization-conformity-law`
+- norm: Law on Standardization, Technical Regulation and Accreditation of Conformity Assessment
+- status: `updated`
+- url: https://legalinfo.mn/mn/detail/13071
+- normalized_sha256: `9387a8dbad0c9badc58a09f225d963ecc7f49a06161cdfb960e2c5be534170c5`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-legal-standardization-conformity-law/snapshots/2026-10-01/normalized.txt`
+- diff_summary: 1 added lines, 4 removed lines
+
+```diff
+--- previous
++++ current
+@@ -10,5 +10,4 @@
+ A
+ A
+-Бүртгүүлэх
+ Нэвтрэх
+ en
+@@ -28,10 +27,8 @@
+ Төсөлд санал өгөх
+ Хуулийн төсөлд санал өгөх
+-ЗХХА-ын төсөлд санал өгөх
++Тогтоолын төсөлд санал өгөх
+ Хэлэлцүүлэг
+ Сонирхлын бүлэг
+ Хайлт
+-Бүртгүүлэх
+-Бүртгүүлэх
+ Нүүр
+ Монгол Улсын хууль
+```

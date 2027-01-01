@@ -1,0 +1,14 @@
+{
+  "source_id": "mn-crc-radio-frequency-overview",
+  "country": "mongolia",
+  "norm": "CRC radio frequency overview",
+  "url": "https://crc.gov.mn/radio-davtamzh/tanilcuulga-3",
+  "fetched_at": "2027-01-01T07:54:44+00:00",
+  "title": "Танилцуулга email email",
+  "charset": "utf-8",
+  "source_format": "html",
+  "capture_method": "generic_html",
+  "normalized_sha256": "418b9e3d700416857e52f9e89ccd85a64ae06733b4937602d28757dfdac52c99",
+  "status": "updated",
+  "compared_to": "/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-crc-radio-frequency-overview/snapshots/2026-12-01/normalized.txt"
+}

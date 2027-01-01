@@ -1,0 +1,14 @@
+{
+  "source_id": "br-anatel-ocd-list",
+  "country": "brazil",
+  "norm": "Organismos de Certificacao Designados",
+  "url": "https://www.gov.br/anatel/pt-br/regulado/certificacao-de-produtos/ocds",
+  "fetched_at": "2027-01-01T07:54:32+00:00",
+  "title": "Organismos de Certificação Designados (OCD) Portal Gov.br",
+  "charset": "utf-8",
+  "source_format": "html",
+  "capture_method": "generic_html",
+  "normalized_sha256": "3fac6b8b351f6f38ff244e462f00ba83db42adc4c8ef910b2f187427d15e2113",
+  "status": "updated",
+  "compared_to": "/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-anatel-ocd-list/snapshots/2026-12-01/normalized.txt"
+}

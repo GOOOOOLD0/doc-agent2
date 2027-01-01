@@ -1,0 +1,14 @@
+{
+  "source_id": "mn-legal-radio-waves-law",
+  "country": "mongolia",
+  "norm": "Radio Waves Law of Mongolia",
+  "url": "https://legalinfo.mn/mn/detail/443",
+  "fetched_at": "2027-01-01T07:54:58+00:00",
+  "title": "РАДИО ДОЛГИОНЫ ТУХАЙ",
+  "charset": "utf-8",
+  "source_format": "html",
+  "capture_method": "generic_html",
+  "normalized_sha256": "e9596f43221bb49266213ec2349f7f770ea7b5cce0cf30e90c724f395d236775",
+  "status": "updated",
+  "compared_to": "/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/mongolia/sources/mn-legal-radio-waves-law/snapshots/2026-10-01/normalized.txt"
+}

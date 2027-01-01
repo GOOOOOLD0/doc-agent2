@@ -235,3 +235,11 @@
  |
  Observação: Este texto não substitui o publicado no DOU de 29/10/2021.
 ```
+## 2027-01-01T07:54:22+00:00
+
+- source_id: `br-act-9523-2021`
+- norm: Act No. 9,523/2021, technical and operational requirements for satellite communication systems
+- status: `no-update`
+- url: https://informacoes.anatel.gov.br/legislacao/atos-de-requisitos-tecnicos-de-gestao-do-espectro/2021/1598-ato-9523
+- normalized_sha256: `da75091b4a3e1f227da3b00a525133c3489a14a95da625b737fa6c147af9b589`
+- compared_to: `/home/runner/work/doc-agent2/doc-agent2/wiki/raw/landing_rights/brazil/sources/br-act-9523-2021/snapshots/2026-12-01/normalized.txt`
